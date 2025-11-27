@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Novel Auto Reader",
+  "version": "1.2",
+  "description": "小説サイトを自動で読み上げ、次ページへ進む拡張。",
+  "permissions": [
+    "tts",
+    "scripting",
+    "activeTab",
+    "storage",
+    "tabs"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Novel Auto Reader"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
